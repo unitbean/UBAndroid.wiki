@@ -7,7 +7,7 @@
 1. [Code Guidelines](https://github.com/GeniusRUS/UBAndroid/wiki/Code-Guidelines)
 1. [Языки разработки](https://github.com/GeniusRUS/UBAndroid/wiki/%D0%AF%D0%B7%D1%8B%D0%BA%D0%B8-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8)
 1. [Архитектура](https://github.com/GeniusRUS/UBAndroid/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0)
-1. Тестирование
+1. [Тестирование](https://github.com/GeniusRUS/UBAndroid/wiki/%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
 1. Работа с legacy-кодом
 1. Доступы и ключи
 1. Используемые решения
