@@ -21,6 +21,25 @@ RecyclerView - это современная реализация списка �
 
 ***
 
+Для полноценной работы нужны три объекта:
+1. Экземпляр `RecyclerView` в разметке
+1. Установленный `LayoutManager` (можно определить через разметку `RecyclerView` с помощью атрибута `app:layout_manager`)
+1. Установленный адаптер
+
+Пример явной установки:
+```kotlin
+val recyclerView = findViewById<RecyclerView>(R.id.rv_items)
+recyclerView.layoutManager = LinearLayoutManager(this)
+recyclerView.adapter = CustomRecyclerAdapter()
+```
+
+`LayoutManager` отвечает за расположение и перемещение ячеек в `RecyclerView`. Есть стандартные реализации:
+1. [LinearLayoutManager](http://blog.nkdroidsolutions.com/android-horizontal-vertical-recyclerview-example/) - линейное отображение, друг за другом. Можно поменять ориентацию, чтобы начало списка было вверху или внизу
+1. [GridLayoutManager](https://stackoverflow.com/questions/40587168/simple-android-grid-example-using-recyclerview-with-gridlayoutmanager-like-the) - отображение в виде плитки, но с равными размерами
+1. [StaggeredGridLayoutManager](https://stackoverflow.com/questions/29642389/no-good-example-about-recyclerview-and-staggeredgridlayoutmanager-in-android-doc) - отображение в виду плитки, размеры ячеек могут быть неравными
+
+***
+
 Дополнительные материалы:
 
 [Официальный пример](https://developer.android.com/guide/topics/ui/layout/recyclerview)
