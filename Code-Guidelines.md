@@ -6,7 +6,7 @@
 ### Структура папок в проекте
 
 В корневом разделе проекта лежат основные папки:
-1. **di** - тут все, что связано с [Dagger 2](https://github.com/GeniusRUS/UBAndroid/wiki/Dagger-2)
+1. **di** - тут все, что связано с [Dagger 2](https://github.com/unitbean/UBAndroid/wiki/Dagger-2)
 1. **ui** - тут все экраны, и связанные с ними `Presenters`, `Interactors`, etc
 1. **utils** - тут служебные и переиспользуемые компоненты, типа `Extension`-функций, методов логгирования, получения из `SharedPreferences` и пр.
 1. **Application** - класс, расширяющий `android.app.Application`
