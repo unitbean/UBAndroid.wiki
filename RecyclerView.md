@@ -42,4 +42,6 @@ recyclerView.adapter = CustomRecyclerAdapter()
 
 Дополнительные материалы:
 
-[Официальный пример](https://developer.android.com/guide/topics/ui/layout/recyclerview)
+* [Официальный пример](https://developer.android.com/guide/topics/ui/layout/recyclerview)
+* [Anatomy of RecyclerView: a Search for a ViewHolder](https://android.jlelse.eu/anatomy-of-recyclerview-part-1-a-search-for-a-viewholder-404ba3453714)
+* [Anatomy of RecyclerView: a Search for a ViewHolder (continued)](https://android.jlelse.eu/anatomy-of-recyclerview-part-1-a-search-for-a-viewholder-continued-d81c631a2b91)
