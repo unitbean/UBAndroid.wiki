@@ -3,3 +3,9 @@
 * [Познавательно-практический экскурс в архитектуру Android](https://xakep.ru/2014/05/21/excurse-in-android-architecture/)
 
 * [Наиболее полный жизненный цикл фрагментов](https://raw.githubusercontent.com/xxv/android-lifecycle/master/complete_android_fragment_lifecycle.png)
+
+* [Telegram-канал об Android-разработке](https://t.me/android_ru)
+
+* [Telegram-канал о языке Kotlin](https://t.me/kotlin_lang)
+
+* [Telegram-канал об использовании Dagger2](https://t.me/dagger_2)
