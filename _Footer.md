@@ -4,6 +4,8 @@
 
 * [Наиболее полный жизненный цикл фрагментов](https://raw.githubusercontent.com/xxv/android-lifecycle/master/complete_android_fragment_lifecycle.png)
 
+* [Цикл статей о внутреннем устройстве Android](https://m.habr.com/ru/company/solarsecurity/blog/334796/)
+
 * [Telegram-канал об Android-разработке](https://t.me/android_ru)
 
 * [Telegram-канал о языке Kotlin](https://t.me/kotlin_lang)
